@@ -1,0 +1,63 @@
+### Create User
+POST http://localhost:5000/api/users
+Content-Type: application/json
+
+{
+  "username":"admin",
+  "password":"123456",
+  "role":"admin"
+}
+
+###
+
+GET http://localhost:5000/api/users
+
+###
+
+GET http://localhost:5000/api/users/1
+
+###
+
+PUT http://localhost:5000/api/users/1
+Content-Type: application/json
+
+{
+  "username":"superadmin"
+}
+
+###
+
+DELETE http://localhost:5000/api/users/1
+
+###
+
+POST http://localhost:5000/api/applicants
+Content-Type: application/json
+
+{
+  "fullName":"Alagie Baldeh",
+  "gender":"Male",
+  "nationalId":"GMB12345",
+  "phone":"7000000"
+}
+
+###
+
+GET http://localhost:5000/api/applicants
+
+###
+
+GET http://localhost:5000/api/applicants/1
+
+###
+
+PUT http://localhost:5000/api/applicants/1
+Content-Type: application/json
+
+{
+  "phone":"7999999"
+}
+
+###
+
+DELETE http://localhost:5000/api/applicants/1
